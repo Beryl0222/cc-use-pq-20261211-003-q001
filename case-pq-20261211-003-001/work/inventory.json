@@ -1,0 +1,28 @@
+{
+  "format": "foldout-printed-inventory/1",
+  "old": "bd2b3522370e597b8b15d704acb3a49a72f559bf9eb01fc01a9cefa48099022e",
+  "runLimit": 60,
+  "locations": [
+    {
+      "location": "FarmYardStand",
+      "route": "FarmOnly",
+      "quantity": 20,
+      "edition": "StoneMillFold-2026-12",
+      "firstReceived": 700
+    },
+    {
+      "location": "WestLocker",
+      "route": "RiverOut",
+      "quantity": 40,
+      "edition": "StoneMillFold-2026-12",
+      "firstReceived": 725
+    },
+    {
+      "location": "EastLocker",
+      "route": "RiverReturn",
+      "quantity": 30,
+      "edition": "StoneMillFold-2026-12",
+      "firstReceived": 730
+    }
+  ]
+}

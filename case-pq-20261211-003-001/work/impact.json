@@ -1,0 +1,673 @@
+{
+  "case": "pq-20261211-003-001",
+  "generatedAtCutoff": 960,
+  "cutoffClock": "16:00",
+  "conclusion": {
+    "affectedDirection": "StoneBridge -> BridgeWorks -> Mill (RiverOut，石桥到磨坊顺向临河段)",
+    "closureStop": "BridgeWorks",
+    "closureWindow": {
+      "from": 780,
+      "to": 1080,
+      "clock": "13:00-18:00",
+      "boundary": "左闭右开；18:00 整已恢复"
+    },
+    "unaffectedDirection": "Mill -> EastGate -> StoneBridge (RiverReturn，返程经东入口)",
+    "otherContinuingRoutes": [
+      "FarmOnly"
+    ],
+    "nameOnlyTrap": "RiverOut 与 RiverReturn 的页都含/经同一桥牌 StoneBridge；按桥名整批更换会误伤 EastLocker 的返程库存。"
+  },
+  "reports": {
+    "oldChecksum": "bd2b3522370e597b8b15d704acb3a49a72f559bf9eb01fc01a9cefa48099022e",
+    "newChecksum": "d2443f83258de81f1bf64c413025847bd01b6bf69a096029a177bd85b0479828",
+    "oldRoutes": [
+      {
+        "route": "FarmOnly",
+        "state": "available",
+        "issues": []
+      },
+      {
+        "route": "RiverOut",
+        "state": "available",
+        "issues": []
+      },
+      {
+        "route": "RiverReturn",
+        "state": "available",
+        "issues": []
+      }
+    ],
+    "newRoutes": [
+      {
+        "route": "FarmOnly",
+        "state": "available",
+        "issues": []
+      },
+      {
+        "route": "RiverOut",
+        "state": "needs_material",
+        "issues": [
+          {
+            "stop": "BridgeWorks",
+            "reason": "closed_stop",
+            "blockerChannel": "BridgeNotice"
+          }
+        ]
+      },
+      {
+        "route": "RiverReturn",
+        "state": "available",
+        "issues": []
+      }
+    ],
+    "newFlagged": [
+      {
+        "span": {
+          "channel": "BridgePiece1",
+          "from": 0,
+          "to": 243
+        },
+        "reason": "unsupported editorial type"
+      }
+    ]
+  },
+  "scopeFindings": [
+    {
+      "route": "RiverOut",
+      "direction": "StoneBridge -> Mill",
+      "orderedStops": [
+        "StoneBridge",
+        "BridgeWorks",
+        "Mill"
+      ],
+      "closureStop": "BridgeWorks",
+      "closureWindow": {
+        "from": 780,
+        "to": 1080
+      },
+      "closureClock": "13:00-18:00",
+      "inScopeIntervals": [
+        {
+          "label": "BridgeWorks 到停/参观窗口",
+          "interval": {
+            "from": 776,
+            "to": 781,
+            "wait": 0
+          }
+        },
+        {
+          "label": "驶入 BridgeWorks 的有向步行段",
+          "interval": {
+            "from": 770,
+            "to": 776,
+            "wait": 0
+          }
+        },
+        {
+          "label": "驶出 BridgeWorks -> Mill 的有向步行段",
+          "interval": {
+            "from": 781,
+            "to": 787,
+            "wait": 0
+          }
+        }
+      ],
+      "overlappingIntervals": [
+        {
+          "label": "BridgeWorks 到停/参观窗口",
+          "from": 776,
+          "to": 781,
+          "wait": 0,
+          "clock": "12:56-13:01"
+        },
+        {
+          "label": "驶出 BridgeWorks -> Mill 的有向步行段",
+          "from": 781,
+          "to": 787,
+          "wait": 0,
+          "clock": "13:01-13:07"
+        }
+      ],
+      "affected": true
+    },
+    {
+      "route": "RiverOut",
+      "direction": "StoneBridge -> Mill",
+      "orderedStops": [
+        "StoneBridge",
+        "BridgeWorks",
+        "Mill"
+      ],
+      "closureStop": "BridgeWorks",
+      "closureWindow": {
+        "from": 780,
+        "to": 1080
+      },
+      "closureClock": "13:00-18:00",
+      "inScopeIntervals": [
+        {
+          "label": "BridgeWorks 到停/参观窗口",
+          "interval": {
+            "from": 776,
+            "to": 781,
+            "wait": 0
+          }
+        },
+        {
+          "label": "驶入 BridgeWorks 的有向步行段",
+          "interval": {
+            "from": 770,
+            "to": 776,
+            "wait": 0
+          }
+        },
+        {
+          "label": "驶出 BridgeWorks -> Mill 的有向步行段",
+          "interval": {
+            "from": 781,
+            "to": 787,
+            "wait": 0
+          }
+        }
+      ],
+      "overlappingIntervals": [
+        {
+          "label": "BridgeWorks 到停/参观窗口",
+          "from": 776,
+          "to": 781,
+          "wait": 0,
+          "clock": "12:56-13:01"
+        },
+        {
+          "label": "驶出 BridgeWorks -> Mill 的有向步行段",
+          "from": 781,
+          "to": 787,
+          "wait": 0,
+          "clock": "13:01-13:07"
+        }
+      ],
+      "affected": true
+    }
+  ],
+  "lockers": [
+    {
+      "kiosk": "EastLocker",
+      "route": "RiverReturn",
+      "language": "base",
+      "pickupDate": {
+        "from": 780,
+        "to": 791
+      },
+      "pickupClock": "13:00-13:11",
+      "firstWalkStart": 790,
+      "lastStopEnd": 836,
+      "cardStops": [
+        {
+          "stop": "Mill",
+          "starts": 790,
+          "ends": 805,
+          "clock": "13:10-13:25"
+        },
+        {
+          "stop": "EastGate",
+          "starts": 810,
+          "ends": 818,
+          "clock": "13:30-13:38"
+        },
+        {
+          "stop": "StoneBridge",
+          "starts": 826,
+          "ends": 836,
+          "clock": "13:46-13:56"
+        }
+      ],
+      "nameMentioningStoneBridge": true,
+      "directionScopedAffected": false,
+      "overlappingIntervals": [],
+      "lookupSamples": {
+        "eastAt785": {
+          "at": 785,
+          "atClock": "13:05",
+          "state": "available",
+          "date": {
+            "from": 780,
+            "to": 791
+          }
+        },
+        "eastAt791": {
+          "at": 791,
+          "atClock": "13:11",
+          "state": "outside_pickup",
+          "date": {
+            "from": 780,
+            "to": 791
+          }
+        }
+      },
+      "crossLookup": {
+        "crossWestReturn": {
+          "queriedKiosk": "WestLocker",
+          "queriedRoute": "RiverReturn",
+          "at": 785,
+          "state": "not_issued"
+        }
+      },
+      "reprint": {
+        "location": "EastLocker",
+        "route": "RiverReturn",
+        "previousCopies": 30,
+        "replacement": 0,
+        "status": "unchanged"
+      }
+    },
+    {
+      "kiosk": "WestLocker",
+      "route": "RiverOut",
+      "language": "base",
+      "pickupDate": {
+        "from": 720,
+        "to": 761
+      },
+      "pickupClock": "12:00-12:41",
+      "firstWalkStart": 760,
+      "lastStopEnd": 802,
+      "cardStops": [
+        {
+          "stop": "StoneBridge",
+          "starts": 760,
+          "ends": 770,
+          "clock": "12:40-12:50"
+        },
+        {
+          "stop": "BridgeWorks",
+          "starts": 776,
+          "ends": 781,
+          "clock": "12:56-13:01"
+        },
+        {
+          "stop": "Mill",
+          "starts": 787,
+          "ends": 802,
+          "clock": "13:07-13:22"
+        }
+      ],
+      "nameMentioningStoneBridge": true,
+      "directionScopedAffected": true,
+      "overlappingIntervals": [
+        {
+          "label": "BridgeWorks 到停/参观窗口",
+          "from": 776,
+          "to": 781,
+          "wait": 0,
+          "clock": "12:56-13:01"
+        },
+        {
+          "label": "驶出 BridgeWorks -> Mill 的有向步行段",
+          "from": 781,
+          "to": 787,
+          "wait": 0,
+          "clock": "13:01-13:07"
+        }
+      ],
+      "lookupSamples": {
+        "westAt740": {
+          "at": 740,
+          "atClock": "12:20",
+          "state": "available",
+          "date": {
+            "from": 720,
+            "to": 761
+          }
+        },
+        "westAt761": {
+          "at": 761,
+          "atClock": "12:41",
+          "state": "outside_pickup",
+          "date": {
+            "from": 720,
+            "to": 761
+          }
+        }
+      },
+      "crossLookup": {
+        "crossEastOut": {
+          "queriedKiosk": "EastLocker",
+          "queriedRoute": "RiverOut",
+          "at": 785,
+          "state": "not_issued"
+        }
+      },
+      "reprint": {
+        "location": "WestLocker",
+        "route": "RiverOut",
+        "previousCopies": 40,
+        "replacement": 0,
+        "status": "hold_for_material"
+      }
+    }
+  ],
+  "reprintQueue": {
+    "before": "bd2b3522370e597b8b15d704acb3a49a72f559bf9eb01fc01a9cefa48099022e",
+    "after": "d2443f83258de81f1bf64c413025847bd01b6bf69a096029a177bd85b0479828",
+    "remainingRunLimit": 60,
+    "records": [
+      {
+        "location": "FarmYardStand",
+        "route": "FarmOnly",
+        "previousCopies": 20,
+        "replacement": 0,
+        "status": "unchanged"
+      },
+      {
+        "location": "WestLocker",
+        "route": "RiverOut",
+        "previousCopies": 40,
+        "replacement": 0,
+        "status": "hold_for_material"
+      },
+      {
+        "location": "EastLocker",
+        "route": "RiverReturn",
+        "previousCopies": 30,
+        "replacement": 0,
+        "status": "unchanged"
+      }
+    ]
+  },
+  "byteChecks": [
+    {
+      "kind": "closure-frame",
+      "notice": "BridgeRepair-20261212",
+      "stop": "BridgeWorks",
+      "window": {
+        "from": 780,
+        "to": 1080
+      },
+      "received": 860,
+      "span": {
+        "channel": "BridgeNotice",
+        "from": 0,
+        "to": 110
+      },
+      "wireSha256": "eaa6d87df4f941b263423c52f2e213725cf0a8f9cdb9b3c30840591cd5ab35e4",
+      "payloadSha256": "692cd79b524e07b7dceef2fe21947af4df98ba6782662b7eafe13f328aa49d8c",
+      "wireMatchesManifest": true,
+      "payloadMatchesManifest": true,
+      "parsed": {
+        "type": "closure",
+        "stop": "BridgeWorks",
+        "notice": "BridgeRepair-20261212",
+        "from": 780,
+        "to": 1080,
+        "received": 860
+      }
+    },
+    {
+      "kind": "closure-frame",
+      "notice": "BridgeRepair-20261212",
+      "stop": "BridgeWorks",
+      "window": {
+        "from": 780,
+        "to": 1080
+      },
+      "received": 900,
+      "span": {
+        "channel": "BridgeNoticeConfirm",
+        "from": 0,
+        "to": 110
+      },
+      "wireSha256": "9fcbcf61e3cfa66927fbf4cde5beb55f8d77e509a3b0847cf3e71af1729d0be1",
+      "payloadSha256": "496242b597d41c5d0bbab1e672b304b945ed463afeef88fe0d3b69f78cfff428",
+      "wireMatchesManifest": true,
+      "payloadMatchesManifest": true,
+      "parsed": {
+        "type": "closure",
+        "stop": "BridgeWorks",
+        "notice": "BridgeRepair-20261212",
+        "from": 780,
+        "to": 1080,
+        "received": 900
+      }
+    },
+    {
+      "kind": "old-issued-page-frame",
+      "route": "RiverOut",
+      "stop": "StoneBridge",
+      "span": {
+        "channel": "RiverBase",
+        "from": 0,
+        "to": 209
+      },
+      "wireSha256": "e9887871258b2566ca68054733e4931e9de99f3715e934e4b85d9659e9cc7539",
+      "wireMatchesManifest": true,
+      "payloadMatchesManifest": true
+    }
+  ],
+  "plaquePiece": {
+    "kind": "plaque-only-piece",
+    "span": {
+      "channel": "BridgePiece1",
+      "from": 0,
+      "to": 243
+    },
+    "flagReason": "unsupported editorial type",
+    "wireSha256": "d4cd6982f6f4fe9f9a83572817830c0d408a98ea760ce5b7d67dcfe94efc8dba",
+    "wireMatchesManifest": true,
+    "payloadMatchesManifest": true,
+    "parsed": {
+      "type": "bridge-plaque",
+      "stop": "StoneBridge",
+      "notice": "BridgeRepair-20261212",
+      "received": 700,
+      "plaque": "石桥",
+      "text": "第一张收件材料只拓下同一个桥牌：石桥。步行方向与停用时段均未写明，不能据此换页。"
+    }
+  },
+  "otherRoutes": {
+    "FarmOnly": {
+      "newReportState": "available",
+      "pressPages": [
+        {
+          "page": "ReturnRiverPage",
+          "route": "RiverReturn",
+          "bytes": 382
+        },
+        {
+          "page": "FarmPage",
+          "route": "FarmOnly",
+          "bytes": 101
+        }
+      ],
+      "pressHeld": [
+        {
+          "page": "OutboundRiverPage",
+          "route": "RiverOut",
+          "reason": "needs_material"
+        }
+      ],
+      "dispatchVerified": [
+        {
+          "ticket": "FARM-20261212-01",
+          "stand": "FarmStand",
+          "page": "FarmPage",
+          "copies": 20
+        }
+      ],
+      "dispatchTotals": [
+        {
+          "key": "FarmStand/FarmPage",
+          "copies": 20
+        }
+      ],
+      "physicalReceived": [
+        {
+          "page": "FarmPage",
+          "size": 101,
+          "state": "verified"
+        }
+      ],
+      "physicalMissing": [
+        "ReturnRiverPage"
+      ]
+    },
+    "RiverReturn": {
+      "newReportState": "available",
+      "pressPages": [
+        {
+          "page": "ReturnRiverPage",
+          "route": "RiverReturn",
+          "bytes": 382
+        }
+      ]
+    }
+  },
+  "lookups": {
+    "westAt740": {
+      "key": "westAt740",
+      "file": "lookup-west-740.json",
+      "kiosk": "WestLocker",
+      "route": "RiverOut",
+      "at": 740,
+      "result": {
+        "state": "available",
+        "card": {
+          "kiosk": "WestLocker",
+          "route": "RiverOut",
+          "language": "base",
+          "date": {
+            "from": 720,
+            "to": 761
+          },
+          "guide": "bd2b3522370e597b8b15d704acb3a49a72f559bf9eb01fc01a9cefa48099022e",
+          "expires": 761,
+          "starts": 760,
+          "lastStop": 802,
+          "stops": [
+            {
+              "stop": "StoneBridge",
+              "starts": 760,
+              "ends": 770
+            },
+            {
+              "stop": "BridgeWorks",
+              "starts": 776,
+              "ends": 781
+            },
+            {
+              "stop": "Mill",
+              "starts": 787,
+              "ends": 802
+            }
+          ]
+        }
+      }
+    },
+    "westAt761": {
+      "key": "westAt761",
+      "file": "lookup-west-761.json",
+      "kiosk": "WestLocker",
+      "route": "RiverOut",
+      "at": 761,
+      "result": {
+        "state": "outside_pickup",
+        "kiosk": "WestLocker",
+        "route": "RiverOut",
+        "date": {
+          "from": 720,
+          "to": 761
+        }
+      }
+    },
+    "eastAt785": {
+      "key": "eastAt785",
+      "file": "lookup-east-785.json",
+      "kiosk": "EastLocker",
+      "route": "RiverReturn",
+      "at": 785,
+      "result": {
+        "state": "available",
+        "card": {
+          "kiosk": "EastLocker",
+          "route": "RiverReturn",
+          "language": "base",
+          "date": {
+            "from": 780,
+            "to": 791
+          },
+          "guide": "bd2b3522370e597b8b15d704acb3a49a72f559bf9eb01fc01a9cefa48099022e",
+          "expires": 791,
+          "starts": 790,
+          "lastStop": 836,
+          "stops": [
+            {
+              "stop": "Mill",
+              "starts": 790,
+              "ends": 805
+            },
+            {
+              "stop": "EastGate",
+              "starts": 810,
+              "ends": 818
+            },
+            {
+              "stop": "StoneBridge",
+              "starts": 826,
+              "ends": 836
+            }
+          ]
+        }
+      }
+    },
+    "eastAt791": {
+      "key": "eastAt791",
+      "file": "lookup-east-791.json",
+      "kiosk": "EastLocker",
+      "route": "RiverReturn",
+      "at": 791,
+      "result": {
+        "state": "outside_pickup",
+        "kiosk": "EastLocker",
+        "route": "RiverReturn",
+        "date": {
+          "from": 780,
+          "to": 791
+        }
+      }
+    },
+    "crossEastOut": {
+      "key": "crossEastOut",
+      "file": "lookup-cross-east-out.json",
+      "kiosk": "EastLocker",
+      "route": "RiverOut",
+      "at": 785,
+      "result": {
+        "state": "not_issued",
+        "kiosk": "EastLocker",
+        "route": "RiverOut"
+      }
+    },
+    "crossWestReturn": {
+      "key": "crossWestReturn",
+      "file": "lookup-cross-west-return.json",
+      "kiosk": "WestLocker",
+      "route": "RiverReturn",
+      "at": 785,
+      "result": {
+        "state": "not_issued",
+        "kiosk": "WestLocker",
+        "route": "RiverReturn"
+      }
+    }
+  },
+  "gate": {
+    "closureFramesAllVerified": true,
+    "plaqueBytesVerified": true,
+    "oldPageBytesVerified": true,
+    "westOutboundAffected": true,
+    "eastReturnUnaffected": true,
+    "farmOnlyUnchanged": true,
+    "outboundPressWithheld": true,
+    "farmDispatchedAndPhysical": true,
+    "crossLookupsNotIssued": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "checksum": "4cd35829ce6bc078a85aa0a0749de491a82886e3086de320f0f50b40ae46cfb4",
+  "queue": {
+    "format": "foldout-reprint/1",
+    "before": "bd2b3522370e597b8b15d704acb3a49a72f559bf9eb01fc01a9cefa48099022e",
+    "after": "d2443f83258de81f1bf64c413025847bd01b6bf69a096029a177bd85b0479828",
+    "stock": "31659ee33bb0f441bcd6cb04d14308ca9fe8c05d6fc245386b2a4bb3de1e74b5",
+    "remaining": 60,
+    "records": [
+      {
+        "location": "FarmYardStand",
+        "route": "FarmOnly",
+        "previousCopies": 20,
+        "replacement": 0,
+        "status": "unchanged"
+      },
+      {
+        "location": "WestLocker",
+        "route": "RiverOut",
+        "previousCopies": 40,
+        "replacement": 0,
+        "status": "hold_for_material"
+      },
+      {
+        "location": "EastLocker",
+        "route": "RiverReturn",
+        "previousCopies": 30,
+        "replacement": 0,
+        "status": "unchanged"
+      }
+    ]
+  }
+}

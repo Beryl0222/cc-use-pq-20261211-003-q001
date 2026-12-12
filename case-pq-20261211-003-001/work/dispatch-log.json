@@ -1,0 +1,24 @@
+{
+  "format": "foldout-dispatch/1",
+  "press": "3335490abe11980888fa9288096df83f4390ee514d4581080f8a65b1fe71abad",
+  "stands": [
+    {
+      "stand": "FarmStand",
+      "opens": 420,
+      "closes": 1200,
+      "languages": [
+        "base"
+      ]
+    }
+  ],
+  "receipts": [
+    {
+      "ticket": "FARM-20261212-01",
+      "stand": "FarmStand",
+      "page": "FarmPage",
+      "revision": "0b67549bf1dabd461c197aea1329df6b5d4872746fe7b312e58a05fd7f6aa5ed",
+      "instant": 960,
+      "copies": 20
+    }
+  ]
+}

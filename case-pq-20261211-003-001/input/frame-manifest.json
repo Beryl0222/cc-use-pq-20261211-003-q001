@@ -1,0 +1,160 @@
+{
+  "case": "pq-20261211-003-001",
+  "clock": "minutes since 00:00, intervals [from,to)",
+  "closureWindow": {
+    "from": 780,
+    "to": 1080,
+    "label": "13:00-18:00"
+  },
+  "channels": [
+    {
+      "channel": "RiverBase",
+      "office": "River",
+      "file": "wire/river-baseline.wire",
+      "size": 848,
+      "sha256": "23f27ed86b277de0daca18dc472a27174c82f91fb54574435c84e013e7c6ee2d",
+      "frames": [
+        {
+          "index": 0,
+          "recordType": "prose",
+          "received": 430,
+          "span": {
+            "channel": "RiverBase",
+            "from": 0,
+            "to": 209
+          },
+          "payloadBytes": 207,
+          "digest": "42bda6be9d72d6c01d6caf5d0662cbb03cfe1866cb65cfe26f09cc8f1791a225",
+          "wireSha256": "e9887871258b2566ca68054733e4931e9de99f3715e934e4b85d9659e9cc7539"
+        },
+        {
+          "index": 1,
+          "recordType": "prose",
+          "received": 432,
+          "span": {
+            "channel": "RiverBase",
+            "from": 209,
+            "to": 431
+          },
+          "payloadBytes": 220,
+          "digest": "1c7e5e619ea05e24da35b672adbf8423f9db2889339d589612fcc0586a2de429",
+          "wireSha256": "55628f6603dd1116aef683b96a83e5c0ddd2e125019e353a9a3eae0864a597b7"
+        },
+        {
+          "index": 2,
+          "recordType": "prose",
+          "received": 434,
+          "span": {
+            "channel": "RiverBase",
+            "from": 431,
+            "to": 636
+          },
+          "payloadBytes": 203,
+          "digest": "7782ae9e307e96242f365bbcf76bc0b684ec8ac848034a6afe498250da366f8f",
+          "wireSha256": "63bd086e05d3ef12f3359415ae6532350d61f990f81cc5da97ac0b542521e8b7"
+        },
+        {
+          "index": 3,
+          "recordType": "prose",
+          "received": 436,
+          "span": {
+            "channel": "RiverBase",
+            "from": 636,
+            "to": 848
+          },
+          "payloadBytes": 210,
+          "digest": "ade7d736d0edb3ce6abad1aef1edcb573b64e06bcfe4199d481cd99dbb400485",
+          "wireSha256": "3837f6ddded6a3f96c3acfce19995a0e40f010b9b343cbac2937801d7dfcca87"
+        }
+      ]
+    },
+    {
+      "channel": "FarmBase",
+      "office": "Farm",
+      "file": "wire/farm-baseline.wire",
+      "size": 183,
+      "sha256": "714e11bf7fa5897dd2de61c292346b9ae313359cd0dbc375503b4e3a801b439a",
+      "frames": [
+        {
+          "index": 0,
+          "recordType": "prose",
+          "received": 440,
+          "span": {
+            "channel": "FarmBase",
+            "from": 0,
+            "to": 183
+          },
+          "payloadBytes": 181,
+          "digest": "628e131dc845660af086515e527e30fa9c467de23cd87c19c66a5123507ebf8a",
+          "wireSha256": "714e11bf7fa5897dd2de61c292346b9ae313359cd0dbc375503b4e3a801b439a"
+        }
+      ]
+    },
+    {
+      "channel": "BridgePiece1",
+      "office": "River",
+      "file": "wire/piece-1-plaque.wire",
+      "size": 243,
+      "sha256": "d4cd6982f6f4fe9f9a83572817830c0d408a98ea760ce5b7d67dcfe94efc8dba",
+      "frames": [
+        {
+          "index": 0,
+          "recordType": "bridge-plaque",
+          "received": 700,
+          "span": {
+            "channel": "BridgePiece1",
+            "from": 0,
+            "to": 243
+          },
+          "payloadBytes": 241,
+          "digest": "38c80b475529cc931a553679a415cd3fbd8fafdd2c5466536a439c3edff9c8a8",
+          "wireSha256": "d4cd6982f6f4fe9f9a83572817830c0d408a98ea760ce5b7d67dcfe94efc8dba"
+        }
+      ]
+    },
+    {
+      "channel": "BridgeNotice",
+      "office": "River",
+      "file": "wire/piece-2-notice.wire",
+      "size": 110,
+      "sha256": "eaa6d87df4f941b263423c52f2e213725cf0a8f9cdb9b3c30840591cd5ab35e4",
+      "frames": [
+        {
+          "index": 0,
+          "recordType": "closure",
+          "received": 860,
+          "span": {
+            "channel": "BridgeNotice",
+            "from": 0,
+            "to": 110
+          },
+          "payloadBytes": 108,
+          "digest": "692cd79b524e07b7dceef2fe21947af4df98ba6782662b7eafe13f328aa49d8c",
+          "wireSha256": "eaa6d87df4f941b263423c52f2e213725cf0a8f9cdb9b3c30840591cd5ab35e4"
+        }
+      ]
+    },
+    {
+      "channel": "BridgeNoticeConfirm",
+      "office": "River",
+      "file": "wire/piece-3-confirm.wire",
+      "size": 110,
+      "sha256": "9fcbcf61e3cfa66927fbf4cde5beb55f8d77e509a3b0847cf3e71af1729d0be1",
+      "frames": [
+        {
+          "index": 0,
+          "recordType": "closure",
+          "received": 900,
+          "span": {
+            "channel": "BridgeNoticeConfirm",
+            "from": 0,
+            "to": 110
+          },
+          "payloadBytes": 108,
+          "digest": "496242b597d41c5d0bbab1e672b304b945ed463afeef88fe0d3b69f78cfff428",
+          "wireSha256": "9fcbcf61e3cfa66927fbf4cde5beb55f8d77e509a3b0847cf3e71af1729d0be1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "format": "foldout-press-order/1",
+  "review": "d2443f83258de81f1bf64c413025847bd01b6bf69a096029a177bd85b0479828",
+  "bound": 200000,
+  "pages": [
+    {
+      "page": "OutboundRiverPage",
+      "route": "RiverOut",
+      "language": "base",
+      "first": 0,
+      "last": 3,
+      "headings": true
+    },
+    {
+      "page": "ReturnRiverPage",
+      "route": "RiverReturn",
+      "language": "base",
+      "first": 0,
+      "last": 3,
+      "headings": true
+    },
+    {
+      "page": "FarmPage",
+      "route": "FarmOnly",
+      "language": "base",
+      "first": 0,
+      "last": 1,
+      "headings": true
+    }
+  ]
+}

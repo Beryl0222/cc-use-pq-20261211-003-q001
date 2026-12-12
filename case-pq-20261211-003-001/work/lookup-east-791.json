@@ -1,0 +1,9 @@
+{
+  "state": "outside_pickup",
+  "kiosk": "EastLocker",
+  "route": "RiverReturn",
+  "date": {
+    "from": 780,
+    "to": 791
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "files": [
+    {
+      "channel": "RiverBase",
+      "office": "River",
+      "file": "wire/river-baseline.wire"
+    },
+    {
+      "channel": "FarmBase",
+      "office": "Farm",
+      "file": "wire/farm-baseline.wire"
+    },
+    {
+      "channel": "BridgePiece1",
+      "office": "River",
+      "file": "wire/piece-1-plaque.wire"
+    },
+    {
+      "channel": "BridgeNotice",
+      "office": "River",
+      "file": "wire/piece-2-notice.wire"
+    },
+    {
+      "channel": "BridgeNoticeConfirm",
+      "office": "River",
+      "file": "wire/piece-3-confirm.wire"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "format": "foldout/1",
+  "edition": "StoneMillFold-2026-12",
+  "stops": [
+    {
+      "stop": "StoneBridge",
+      "office": "River",
+      "minutes": 10,
+      "windows": [
+        {
+          "from": 480,
+          "to": 1080
+        }
+      ]
+    },
+    {
+      "stop": "BridgeWorks",
+      "office": "River",
+      "minutes": 5,
+      "windows": [
+        {
+          "from": 480,
+          "to": 1080
+        }
+      ]
+    },
+    {
+      "stop": "Mill",
+      "office": "River",
+      "minutes": 15,
+      "windows": [
+        {
+          "from": 480,
+          "to": 1080
+        }
+      ]
+    },
+    {
+      "stop": "EastGate",
+      "office": "River",
+      "minutes": 8,
+      "windows": [
+        {
+          "from": 480,
+          "to": 1080
+        }
+      ]
+    },
+    {
+      "stop": "Barn",
+      "office": "Farm",
+      "minutes": 10,
+      "windows": [
+        {
+          "from": 420,
+          "to": 1080
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "StoneBridge",
+      "to": "BridgeWorks",
+      "minutes": 6,
+      "windows": [
+        {
+          "from": 480,
+          "to": 1080
+        }
+      ]
+    },
+    {
+      "from": "BridgeWorks",
+      "to": "Mill",
+      "minutes": 6,
+      "windows": [
+        {
+          "from": 480,
+          "to": 1080
+        }
+      ]
+    },
+    {
+      "from": "Mill",
+      "to": "EastGate",
+      "minutes": 5,
+      "windows": [
+        {
+          "from": 480,
+          "to": 1080
+        }
+      ]
+    },
+    {
+      "from": "EastGate",
+      "to": "StoneBridge",
+      "minutes": 8,
+      "windows": [
+        {
+          "from": 480,
+          "to": 1080
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "route": "RiverOut",
+      "language": "base",
+      "first": 760,
+      "latest": 1100,
+      "stops": [
+        "StoneBridge",
+        "BridgeWorks",
+        "Mill"
+      ]
+    },
+    {
+      "route": "RiverReturn",
+      "language": "base",
+      "first": 790,
+      "latest": 1120,
+      "stops": [
+        "Mill",
+        "EastGate",
+        "StoneBridge"
+      ]
+    },
+    {
+      "route": "FarmOnly",
+      "language": "base",
+      "first": 840,
+      "latest": 1020,
+      "stops": [
+        "Barn"
+      ]
+    }
+  ]
+}

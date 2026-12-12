@@ -1,0 +1,32 @@
+{
+  "format": "foldout-pickup/1",
+  "report": "bd2b3522370e597b8b15d704acb3a49a72f559bf9eb01fc01a9cefa48099022e",
+  "kiosks": [
+    {
+      "kiosk": "WestLocker",
+      "routes": [
+        "RiverOut"
+      ],
+      "hours": {
+        "from": 660,
+        "to": 960
+      },
+      "languages": [
+        "base"
+      ]
+    },
+    {
+      "kiosk": "EastLocker",
+      "routes": [
+        "RiverReturn"
+      ],
+      "hours": {
+        "from": 780,
+        "to": 1140
+      },
+      "languages": [
+        "base"
+      ]
+    }
+  ]
+}

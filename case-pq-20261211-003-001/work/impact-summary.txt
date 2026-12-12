@@ -1,0 +1,30 @@
+========================================================================
+事件 pq-20261211-003-001 影响核查（cutoff 16:00）
+========================================================================
+[方向范围] RiverOut StoneBridge -> Mill 经 BridgeWorks；告示 13:00-18:00
+    交叠 -> BridgeWorks 到停/参观窗口 [12:56-13:01)
+    交叠 -> 驶出 BridgeWorks -> Mill 的有向步行段 [13:01-13:07)
+[方向范围] RiverOut StoneBridge -> Mill 经 BridgeWorks；告示 13:00-18:00
+    交叠 -> BridgeWorks 到停/参观窗口 [12:56-13:01)
+    交叠 -> 驶出 BridgeWorks -> Mill 的有向步行段 [13:01-13:07)
+------------------------------------------------------------------------
+[领件柜] EastLocker / RiverReturn 领取时段 13:00-13:11；方向受影响=false
+    补印决策: unchanged replacement=0 copies=30
+    lookup eastAt785 @785: available {"from":780,"to":791}
+    lookup eastAt791 @791: outside_pickup {"from":780,"to":791}
+    跨柜查询 crossWestReturn: not_issued (WestLocker/RiverReturn @785)
+[领件柜] WestLocker / RiverOut 领取时段 12:00-12:41；方向受影响=true
+    补印决策: hold_for_material replacement=0 copies=40
+    lookup westAt740 @740: available {"from":720,"to":761}
+    lookup westAt761 @761: outside_pickup {"from":720,"to":761}
+    跨柜查询 crossEastOut: not_issued (EastLocker/RiverOut @785)
+------------------------------------------------------------------------
+[原字节核验]
+    closure-frame BridgeNotice[0,110) wire=true payload=true sha256=eaa6d87df4f941b2…
+    closure-frame BridgeNoticeConfirm[0,110) wire=true payload=true sha256=9fcbcf61e3cfa669…
+    old-issued-page-frame RiverBase[0,209) wire=true payload=true sha256=e9887871258b2566…
+    plaque-only-piece wire=true payload=true 解析={"type":"bridge-plaque","stop":"StoneBridge","notice":"BridgeRepair-20261212","received":700,"plaque":"石桥","text":"第一张收件材料只拓下同一个桥牌：石桥。步行方向与停用时段均未写明，不能据此换页。"}
+[其它路线] FarmOnly 报告状态=available；press held=["needs_material"]；dispatch=[{"key":"FarmStand/FarmPage","copies":20}]；physical=verified
+========================================================================
+完整机器可读结果: /workspace/case-pq-20261211-003-001/work/impact.json
+处置核查闸门全部通过: 9 项

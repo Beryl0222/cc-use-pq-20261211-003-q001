@@ -1,0 +1,88 @@
+{
+  "initial": "bd2b3522370e597b8b15d704acb3a49a72f559bf9eb01fc01a9cefa48099022e",
+  "current": "d2443f83258de81f1bf64c413025847bd01b6bf69a096029a177bd85b0479828",
+  "editionChanged": false,
+  "details": [
+    {
+      "route": "FarmOnly",
+      "previous": "available",
+      "status": "available",
+      "changes": [],
+      "issues": [],
+      "needsReprint": false
+    },
+    {
+      "route": "RiverOut",
+      "previous": "available",
+      "status": "needs_material",
+      "changes": [
+        {
+          "stop": "BridgeWorks",
+          "reason": "removed",
+          "before": {
+            "digest": "1c7e5e619ea05e24da35b672adbf8423f9db2889339d589612fcc0586a2de429",
+            "visit": {
+              "from": 776,
+              "to": 781,
+              "wait": 0
+            },
+            "walk": {
+              "from": 770,
+              "to": 776,
+              "wait": 0
+            },
+            "origin": {
+              "channel": "RiverBase",
+              "from": 209,
+              "to": 431
+            }
+          },
+          "after": null
+        },
+        {
+          "stop": "Mill",
+          "reason": "removed",
+          "before": {
+            "digest": "7782ae9e307e96242f365bbcf76bc0b684ec8ac848034a6afe498250da366f8f",
+            "visit": {
+              "from": 787,
+              "to": 802,
+              "wait": 0
+            },
+            "walk": {
+              "from": 781,
+              "to": 787,
+              "wait": 0
+            },
+            "origin": {
+              "channel": "RiverBase",
+              "from": 431,
+              "to": 636
+            }
+          },
+          "after": null
+        }
+      ],
+      "issues": [
+        {
+          "stop": "BridgeWorks",
+          "reason": "closed_stop",
+          "blocker": {
+            "channel": "BridgeNotice",
+            "from": 0,
+            "to": 110
+          }
+        }
+      ],
+      "needsReprint": true
+    },
+    {
+      "route": "RiverReturn",
+      "previous": "available",
+      "status": "available",
+      "changes": [],
+      "issues": [],
+      "needsReprint": false
+    }
+  ]
+}

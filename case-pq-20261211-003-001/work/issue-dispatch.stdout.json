@@ -1,0 +1,27 @@
+{
+  "checksum": "c0e13de527e06701f5e1fc0ac540d48198fed69e57fca634cf59b94c4b3fe1ee",
+  "audit": {
+    "format": "foldout-dispatch-audit/1",
+    "cutoff": 960,
+    "press": "3335490abe11980888fa9288096df83f4390ee514d4581080f8a65b1fe71abad",
+    "review": "d2443f83258de81f1bf64c413025847bd01b6bf69a096029a177bd85b0479828",
+    "input": "6ef0b9caab273c6f3a3d176f1cc75f7aa0c41ba1ea3308e953eb1fd34663e8db",
+    "verified": [
+      {
+        "ticket": "FARM-20261212-01",
+        "stand": "FarmStand",
+        "page": "FarmPage",
+        "revision": "0b67549bf1dabd461c197aea1329df6b5d4872746fe7b312e58a05fd7f6aa5ed",
+        "instant": 960,
+        "copies": 20
+      }
+    ],
+    "issues": [],
+    "totals": [
+      {
+        "key": "FarmStand/FarmPage",
+        "copies": 20
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "checksum": "467dc8d4092e96646c140b50f8d8493d7d220f74ac571d605471dfa18297ebaa",
+  "record": {
+    "format": "foldout-kiosk/1",
+    "guide": "bd2b3522370e597b8b15d704acb3a49a72f559bf9eb01fc01a9cefa48099022e",
+    "request": "0c264475e8030a534f139e69b705b55166a3cd939de54a64ff725d4dc6b5e3fe",
+    "cards": [
+      {
+        "kiosk": "EastLocker",
+        "route": "RiverReturn",
+        "language": "base",
+        "date": {
+          "from": 780,
+          "to": 791
+        },
+        "guide": "bd2b3522370e597b8b15d704acb3a49a72f559bf9eb01fc01a9cefa48099022e",
+        "expires": 791,
+        "starts": 790,
+        "lastStop": 836,
+        "stops": [
+          {
+            "stop": "Mill",
+            "starts": 790,
+            "ends": 805
+          },
+          {
+            "stop": "EastGate",
+            "starts": 810,
+            "ends": 818
+          },
+          {
+            "stop": "StoneBridge",
+            "starts": 826,
+            "ends": 836
+          }
+        ]
+      },
+      {
+        "kiosk": "WestLocker",
+        "route": "RiverOut",
+        "language": "base",
+        "date": {
+          "from": 720,
+          "to": 761
+        },
+        "guide": "bd2b3522370e597b8b15d704acb3a49a72f559bf9eb01fc01a9cefa48099022e",
+        "expires": 761,
+        "starts": 760,
+        "lastStop": 802,
+        "stops": [
+          {
+            "stop": "StoneBridge",
+            "starts": 760,
+            "ends": 770
+          },
+          {
+            "stop": "BridgeWorks",
+            "starts": 776,
+            "ends": 781
+          },
+          {
+            "stop": "Mill",
+            "starts": 787,
+            "ends": 802
+          }
+        ]
+      }
+    ],
+    "pending": []
+  }
+}

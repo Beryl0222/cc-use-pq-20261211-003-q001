@@ -1,0 +1,19 @@
+{
+  "text": {
+    "stop": "Barn",
+    "text": "农具场说明：蓝布柜在仓房一柜，凭本折页在 FarmStand 领取农具与蓝布。",
+    "edition": 1,
+    "digest": "628e131dc845660af086515e527e30fa9c467de23cd87c19c66a5123507ebf8a",
+    "source": {
+      "channel": "FarmBase",
+      "from": 0,
+      "to": 183
+    },
+    "visit": {
+      "from": 840,
+      "to": 850,
+      "wait": 0
+    }
+  },
+  "original": "HnsidHlwZSI6InByb3NlIiwic3RvcCI6IkJhcm4iLCJsYW5ndWFnZSI6ImJhc2UiLCJyZXZpc2lvbiI6MSwicmVjZWl2ZWQiOjQ0MCwidGV4dCI6IuWGnOWFt+WcuuivtOaYju+8muiTneW4g+afnOWcqOS7k+aIv+S4gOafnO+8jOWHreacrOaKmOmhteWcqCBGYXJtU3RhbmQg6aKG5Y+W5Yac5YW35LiO6JOd5biD44CCIn0f"
+}

@@ -1,0 +1,221 @@
+{
+  "report": {
+    "format": "foldout-review/1",
+    "edition": "StoneMillFold-2026-12",
+    "cutoff": 720,
+    "guide": "439489c77cd4fd51f91dd2cbb3b547d51741cf564b0865763cc350cba732d10a",
+    "sources": [
+      {
+        "channel": "BridgeNotice",
+        "office": "River",
+        "size": 110,
+        "digest": "eaa6d87df4f941b263423c52f2e213725cf0a8f9cdb9b3c30840591cd5ab35e4"
+      },
+      {
+        "channel": "BridgeNoticeConfirm",
+        "office": "River",
+        "size": 110,
+        "digest": "9fcbcf61e3cfa66927fbf4cde5beb55f8d77e509a3b0847cf3e71af1729d0be1"
+      },
+      {
+        "channel": "BridgePiece1",
+        "office": "River",
+        "size": 243,
+        "digest": "d4cd6982f6f4fe9f9a83572817830c0d408a98ea760ce5b7d67dcfe94efc8dba"
+      },
+      {
+        "channel": "FarmBase",
+        "office": "Farm",
+        "size": 183,
+        "digest": "714e11bf7fa5897dd2de61c292346b9ae313359cd0dbc375503b4e3a801b439a"
+      },
+      {
+        "channel": "RiverBase",
+        "office": "River",
+        "size": 848,
+        "digest": "23f27ed86b277de0daca18dc472a27174c82f91fb54574435c84e013e7c6ee2d"
+      }
+    ],
+    "routes": [
+      {
+        "route": "FarmOnly",
+        "language": "base",
+        "requested": {
+          "from": 840,
+          "to": 1020
+        },
+        "state": "available",
+        "ribbon": [
+          {
+            "stop": "Barn",
+            "text": "农具场说明：蓝布柜在仓房一柜，凭本折页在 FarmStand 领取农具与蓝布。",
+            "edition": 1,
+            "digest": "628e131dc845660af086515e527e30fa9c467de23cd87c19c66a5123507ebf8a",
+            "source": {
+              "channel": "FarmBase",
+              "from": 0,
+              "to": 183
+            },
+            "visit": {
+              "from": 840,
+              "to": 850,
+              "wait": 0
+            }
+          }
+        ],
+        "issues": []
+      },
+      {
+        "route": "RiverOut",
+        "language": "base",
+        "requested": {
+          "from": 760,
+          "to": 1100
+        },
+        "state": "available",
+        "ribbon": [
+          {
+            "stop": "StoneBridge",
+            "text": "石桥是村西的老拱桥，桥牌刻着“石桥”二字；桥北接石阶，南连去磨坊的临河步道。",
+            "edition": 1,
+            "digest": "42bda6be9d72d6c01d6caf5d0662cbb03cfe1866cb65cfe26f09cc8f1791a225",
+            "source": {
+              "channel": "RiverBase",
+              "from": 0,
+              "to": 209
+            },
+            "visit": {
+              "from": 760,
+              "to": 770,
+              "wait": 0
+            }
+          },
+          {
+            "stop": "BridgeWorks",
+            "text": "修桥段：石桥到磨坊之间的临河步道，施工期间以 BridgeWorks 卡口为准，按告示时段绕行或等候。",
+            "edition": 1,
+            "digest": "1c7e5e619ea05e24da35b672adbf8423f9db2889339d589612fcc0586a2de429",
+            "source": {
+              "channel": "RiverBase",
+              "from": 209,
+              "to": 431
+            },
+            "visit": {
+              "from": 776,
+              "to": 781,
+              "wait": 0
+            },
+            "walk": {
+              "from": 770,
+              "to": 776,
+              "wait": 0
+            }
+          },
+          {
+            "stop": "Mill",
+            "text": "磨坊在河东，第一个水轮旁可歇脚；返程不必走修桥段，可由磨坊东入口沿水渠回石桥。",
+            "edition": 1,
+            "digest": "7782ae9e307e96242f365bbcf76bc0b684ec8ac848034a6afe498250da366f8f",
+            "source": {
+              "channel": "RiverBase",
+              "from": 431,
+              "to": 636
+            },
+            "visit": {
+              "from": 787,
+              "to": 802,
+              "wait": 0
+            },
+            "walk": {
+              "from": 781,
+              "to": 787,
+              "wait": 0
+            }
+          }
+        ],
+        "issues": []
+      },
+      {
+        "route": "RiverReturn",
+        "language": "base",
+        "requested": {
+          "from": 790,
+          "to": 1120
+        },
+        "state": "available",
+        "ribbon": [
+          {
+            "stop": "Mill",
+            "text": "磨坊在河东，第一个水轮旁可歇脚；返程不必走修桥段，可由磨坊东入口沿水渠回石桥。",
+            "edition": 1,
+            "digest": "7782ae9e307e96242f365bbcf76bc0b684ec8ac848034a6afe498250da366f8f",
+            "source": {
+              "channel": "RiverBase",
+              "from": 431,
+              "to": 636
+            },
+            "visit": {
+              "from": 790,
+              "to": 805,
+              "wait": 0
+            }
+          },
+          {
+            "stop": "EastGate",
+            "text": "东入口是磨坊东侧的偏门，沿水渠步道回到石桥，午后照常开放，不受石桥修桥告示影响。",
+            "edition": 1,
+            "digest": "ade7d736d0edb3ce6abad1aef1edcb573b64e06bcfe4199d481cd99dbb400485",
+            "source": {
+              "channel": "RiverBase",
+              "from": 636,
+              "to": 848
+            },
+            "visit": {
+              "from": 810,
+              "to": 818,
+              "wait": 0
+            },
+            "walk": {
+              "from": 805,
+              "to": 810,
+              "wait": 0
+            }
+          },
+          {
+            "stop": "StoneBridge",
+            "text": "石桥是村西的老拱桥，桥牌刻着“石桥”二字；桥北接石阶，南连去磨坊的临河步道。",
+            "edition": 1,
+            "digest": "42bda6be9d72d6c01d6caf5d0662cbb03cfe1866cb65cfe26f09cc8f1791a225",
+            "source": {
+              "channel": "RiverBase",
+              "from": 0,
+              "to": 209
+            },
+            "visit": {
+              "from": 826,
+              "to": 836,
+              "wait": 0
+            },
+            "walk": {
+              "from": 818,
+              "to": 826,
+              "wait": 0
+            }
+          }
+        ],
+        "issues": []
+      }
+    ],
+    "flagged": [
+      {
+        "span": {
+          "channel": "BridgePiece1",
+          "from": 0,
+          "to": 243
+        },
+        "reason": "unsupported editorial type"
+      }
+    ]
+  },
+  "checksum": "bd2b3522370e597b8b15d704acb3a49a72f559bf9eb01fc01a9cefa48099022e"
+}

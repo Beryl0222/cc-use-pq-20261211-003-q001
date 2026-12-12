@@ -1,0 +1,79 @@
+{
+  "pack": {
+    "format": "foldout-press/1",
+    "review": "d2443f83258de81f1bf64c413025847bd01b6bf69a096029a177bd85b0479828",
+    "order": "65b839c4369684296fe917c8a73ec078523844d54bb4e9f1b90f8e16ddef0cb5",
+    "bound": 200000,
+    "bytes": 483,
+    "pages": [
+      {
+        "page": "ReturnRiverPage",
+        "route": "RiverReturn",
+        "language": "base",
+        "shown": "Mill\n磨坊在河东，第一个水轮旁可歇脚；返程不必走修桥段，可由磨坊东入口沿水渠回石桥。\n\nEastGate\n东入口是磨坊东侧的偏门，沿水渠步道回到石桥，午后照常开放，不受石桥修桥告示影响。\n\nStoneBridge\n石桥是村西的老拱桥，桥牌刻着“石桥”二字；桥北接石阶，南连去磨坊的临河步道。\n",
+        "bytes": 382,
+        "hash": "743e5d9c75bc3c0b49d8f8223dfbfaccb5cb04ffd0da10e95529c27eb9a2dd1b",
+        "paragraphs": [
+          {
+            "stop": "Mill",
+            "revision": 1,
+            "source": {
+              "channel": "RiverBase",
+              "from": 431,
+              "to": 636
+            },
+            "digest": "7782ae9e307e96242f365bbcf76bc0b684ec8ac848034a6afe498250da366f8f"
+          },
+          {
+            "stop": "EastGate",
+            "revision": 1,
+            "source": {
+              "channel": "RiverBase",
+              "from": 636,
+              "to": 848
+            },
+            "digest": "ade7d736d0edb3ce6abad1aef1edcb573b64e06bcfe4199d481cd99dbb400485"
+          },
+          {
+            "stop": "StoneBridge",
+            "revision": 1,
+            "source": {
+              "channel": "RiverBase",
+              "from": 0,
+              "to": 209
+            },
+            "digest": "42bda6be9d72d6c01d6caf5d0662cbb03cfe1866cb65cfe26f09cc8f1791a225"
+          }
+        ]
+      },
+      {
+        "page": "FarmPage",
+        "route": "FarmOnly",
+        "language": "base",
+        "shown": "Barn\n农具场说明：蓝布柜在仓房一柜，凭本折页在 FarmStand 领取农具与蓝布。\n",
+        "bytes": 101,
+        "hash": "0b67549bf1dabd461c197aea1329df6b5d4872746fe7b312e58a05fd7f6aa5ed",
+        "paragraphs": [
+          {
+            "stop": "Barn",
+            "revision": 1,
+            "source": {
+              "channel": "FarmBase",
+              "from": 0,
+              "to": 183
+            },
+            "digest": "628e131dc845660af086515e527e30fa9c467de23cd87c19c66a5123507ebf8a"
+          }
+        ]
+      }
+    ],
+    "held": [
+      {
+        "page": "OutboundRiverPage",
+        "route": "RiverOut",
+        "reason": "needs_material"
+      }
+    ]
+  },
+  "digest": "3335490abe11980888fa9288096df83f4390ee514d4581080f8a65b1fe71abad"
+}

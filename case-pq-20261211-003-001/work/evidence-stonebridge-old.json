@@ -1,0 +1,19 @@
+{
+  "text": {
+    "stop": "StoneBridge",
+    "text": "石桥是村西的老拱桥，桥牌刻着“石桥”二字；桥北接石阶，南连去磨坊的临河步道。",
+    "edition": 1,
+    "digest": "42bda6be9d72d6c01d6caf5d0662cbb03cfe1866cb65cfe26f09cc8f1791a225",
+    "source": {
+      "channel": "RiverBase",
+      "from": 0,
+      "to": 209
+    },
+    "visit": {
+      "from": 760,
+      "to": 770,
+      "wait": 0
+    }
+  },
+  "original": "HnsidHlwZSI6InByb3NlIiwic3RvcCI6IlN0b25lQnJpZGdlIiwibGFuZ3VhZ2UiOiJiYXNlIiwicmV2aXNpb24iOjEsInJlY2VpdmVkIjo0MzAsInRleHQiOiLnn7PmoaXmmK/mnZHopb/nmoTogIHmi7HmoaXvvIzmoaXniYzliLvnnYDigJznn7PmoaXigJ3kuozlrZfvvJvmoaXljJfmjqXnn7PpmLbvvIzljZfov57ljrvno6jlnYrnmoTkuLTmsrPmraXpgZPjgIIifR8="
+}

@@ -1,0 +1,18 @@
+{
+  "checksum": "267690ca61f80d4e7b8504a45037edfc108b53fe98d6ef2e6536fa80d6f8fcb9",
+  "review": {
+    "format": "foldout-physical-audit/1",
+    "press": "3335490abe11980888fa9288096df83f4390ee514d4581080f8a65b1fe71abad",
+    "inventory": "fb0cf22d2cef5ebe0c6cca4c919e733226949d45ec0bfa95d982184ba339a72a",
+    "received": [
+      {
+        "page": "FarmPage",
+        "size": 101,
+        "state": "verified"
+      }
+    ],
+    "missing": [
+      "ReturnRiverPage"
+    ]
+  }
+}

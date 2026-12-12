@@ -1,0 +1,33 @@
+{
+  "state": "available",
+  "card": {
+    "kiosk": "WestLocker",
+    "route": "RiverOut",
+    "language": "base",
+    "date": {
+      "from": 720,
+      "to": 761
+    },
+    "guide": "bd2b3522370e597b8b15d704acb3a49a72f559bf9eb01fc01a9cefa48099022e",
+    "expires": 761,
+    "starts": 760,
+    "lastStop": 802,
+    "stops": [
+      {
+        "stop": "StoneBridge",
+        "starts": 760,
+        "ends": 770
+      },
+      {
+        "stop": "BridgeWorks",
+        "starts": 776,
+        "ends": 781
+      },
+      {
+        "stop": "Mill",
+        "starts": 787,
+        "ends": 802
+      }
+    ]
+  }
+}
